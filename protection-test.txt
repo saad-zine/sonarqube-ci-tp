@@ -1,1 +1,0 @@
-Test de protection de branche : ce fichier ne doit pas arriver sur main.
